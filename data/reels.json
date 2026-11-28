@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-11-28",
+  "count": 9,
+  "auto": 9,
+  "url": "https://craigmerry.com/date-the-war/#day@2026-11-28@reel",
+  "titles": [
+   "Yemen fighting continues as UN warns of emergency hunger",
+   "Italy and Kuwait link Iranian drone to strike that killed Italians",
+   "Russian attacks kill 10 and injure 55 across Ukraine in a day",
+   "War and weak health care compound Congo's deadliest Ebola outbreak",
+   "North Korean launderers move proceeds of a record crypto theft",
+   "US aircraft fire on a ship trying to run the Iran blockade",
+   "Japan expected to open formal debate on nuclear-powered submarines",
+   "Russian flotilla bound for Libya turns back after a warship sinks",
+   "Taiwan's opposition holds the Taipei mayoralty in local elections"
+  ]
+ },
+ {
   "date": "2026-11-27",
   "count": 8,
   "auto": 8,
@@ -1279,17 +1296,6 @@
   "titles": [
    "China and Philippines summon envoys after maritime encounter",
    "IEA reports substantial emergency-stock drawdown"
-  ]
- },
- {
-  "date": "2026-07-08",
-  "count": 3,
-  "auto": 0,
-  "url": "https://craigmerry.com/date-the-war/#day@2026-07-08@reel",
-  "titles": [
-   "Ceasefire collapses over shipping in Hormuz",
-   "NATO announces new procurement and manufacturing commitments",
-   "IMF July update combines weaker growth and renewed inflation pressure"
   ]
  }
 ]

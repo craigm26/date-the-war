@@ -1,0 +1,311 @@
+[
+  {
+    "id": "d-20261128-kuwait-drone-italians",
+    "date": "2026-11-28",
+    "era": "daily",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 4,
+    "title": "Italy and Kuwait link Iranian drone to strike that killed Italians",
+    "note": "Italy and Kuwait say an Iranian drone was involved in a strike in Kuwait that killed Italians, while Tehran says the US and Israel may be seeking to escalate the war. Deaths of European nationals in a third country could widen the conflict.",
+    "mechanisms": [
+      "private-information",
+      "alliance-entanglement",
+      "steps-to-war"
+    ],
+    "countries": [
+      "Iran",
+      "Kuwait",
+      "Italy"
+    ],
+    "lon": 47.98,
+    "lat": 29.37,
+    "place": "Kuwait",
+    "arc": [
+      [
+        51.39,
+        35.69
+      ],
+      [
+        47.98,
+        29.37
+      ]
+    ],
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss"
+    },
+    "checked": "2026-11-28",
+    "auto": true,
+    "limitations": "Attribution is contested, and the summary gives no casualty count or independent forensic evidence. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261128-us-fires-blockade-ship",
+    "date": "2026-11-28",
+    "era": "daily",
+    "group": "Economic",
+    "sub": "Energy and maritime chokepoints",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "US aircraft fire on a ship trying to run the Iran blockade",
+    "note": "The report says US aircraft fired precision munitions into the stern of a vessel that attempted to run the blockade of Iran. Use of force against shipping raises the risk of confrontation with Iran or the states tied to targeted vessels.",
+    "mechanisms": [
+      "steps-to-war",
+      "security-dilemma"
+    ],
+    "countries": [
+      "United States",
+      "Iran"
+    ],
+    "lon": 60,
+    "lat": 24,
+    "place": "Waters off Iran",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/11/28/world/us-military-fires-ship-iran-blockade/"
+    },
+    "checked": "2026-11-28",
+    "auto": true,
+    "limitations": "The summary does not give the exact location, the ship's ownership or flag, or any casualties. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261128-russia-drones-ukraine-toll",
+    "date": "2026-11-28",
+    "era": "daily",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 4,
+    "title": "Russian attacks kill 10 and injure 55 across Ukraine in a day",
+    "note": "The source reports 10 dead and 55 injured over the past day, with 162 drones launched overnight, including 74 jet-powered ones. Heavy strikes using faster drones point to continued escalation of the air war.",
+    "mechanisms": [
+      "commitment-problem"
+    ],
+    "countries": [
+      "Russia",
+      "Ukraine"
+    ],
+    "lon": 31.29,
+    "lat": 51.49,
+    "place": "Chernihiv Oblast",
+    "arc": [
+      [
+        37.62,
+        55.75
+      ],
+      [
+        31.29,
+        51.49
+      ]
+    ],
+    "global": false,
+    "metric": "162 drones",
+    "metricName": "Drones launched overnight, as reported by Ukraine's Air Force",
+    "source": {
+      "label": "Kyiv Independent",
+      "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-55-across-ukraine-over-past-day-as-deadly-strike-hits-chernihiv-oblast-businesses/"
+    },
+    "checked": "2026-11-28",
+    "auto": true,
+    "limitations": "Casualty and drone figures come from Ukrainian authorities and are not independently verified. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261128-russian-flotilla-libya-turns",
+    "date": "2026-11-28",
+    "era": "daily",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Contextual",
+    "mag": 1,
+    "title": "Russian flotilla bound for Libya turns back after a warship sinks",
+    "note": "Officials cited by the source confirm that a Russian military flotilla heading to Libya turned around following the sinking of a warship. The reversal bears on Russia's ability to sustain forces and partners in the Mediterranean and Africa.",
+    "mechanisms": [
+      "power-transition"
+    ],
+    "countries": [
+      "Russia",
+      "Libya",
+      "Ukraine"
+    ],
+    "lon": 18,
+    "lat": 34,
+    "place": "Mediterranean route to Libya",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/11/28/world/russian-military-flotilla-libya-turns-around/"
+    },
+    "checked": "2026-11-28",
+    "auto": true,
+    "limitations": "Confirmation rests on unnamed officials, one of them from a party to the war, and the summary does not establish the cause of the sinking. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261128-yemen-fighting-hunger",
+    "date": "2026-11-28",
+    "era": "daily",
+    "group": "Environmental",
+    "sub": "Food security and climate stress",
+    "dir": "Escalatory",
+    "mag": 5,
+    "title": "Yemen fighting continues as UN warns of emergency hunger",
+    "note": "Government forces hit Houthi positions while the UN reports about 1.8 million people facing emergency levels of hunger in government-held areas. Renewed combat can further restrict food access and deepen the crisis.",
+    "mechanisms": [
+      "state-weakness"
+    ],
+    "countries": [
+      "Yemen"
+    ],
+    "lon": 44.02,
+    "lat": 13.58,
+    "place": "Yemen",
+    "arc": null,
+    "global": false,
+    "metric": "about 1.8 million people",
+    "metricName": "People facing emergency hunger in government-held areas",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss"
+    },
+    "checked": "2026-11-28",
+    "auto": true,
+    "limitations": "The hunger figure covers only government-held areas, and the summary does not verify battlefield results. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261128-congo-ebola-war",
+    "date": "2026-11-28",
+    "era": "daily",
+    "group": "Social",
+    "sub": "Humanitarian consequences",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "War and weak health care compound Congo's deadliest Ebola outbreak",
+    "note": "The source reports that war and a failing health system are colliding with Congo's deadliest Ebola outbreak, at high cost to patients and health workers. Disease in a conflict zone can further strain state capacity and drive displacement.",
+    "mechanisms": [
+      "state-weakness"
+    ],
+    "countries": [
+      "Democratic Republic of the Congo"
+    ],
+    "lon": 29.23,
+    "lat": -1.68,
+    "place": "Eastern Congo",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak?traffic_source=rss"
+    },
+    "checked": "2026-11-28",
+    "auto": true,
+    "limitations": "This is a feature account whose summary gives no case counts or measure of the war's effect on transmission. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261128-north-korea-crypto-theft",
+    "date": "2026-11-28",
+    "era": "daily",
+    "group": "Technology",
+    "sub": "Cyber and hybrid activity",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "North Korean launderers move proceeds of a record crypto theft",
+    "note": "Researchers report that launderers are using little-known services to move funds from the Binance theft of Oct. 29, which US authorities blame on North Korean hackers. Stolen funds on this scale could help a sanctioned state finance military programs.",
+    "mechanisms": [
+      "private-information"
+    ],
+    "countries": [
+      "North Korea",
+      "United States"
+    ],
+    "lon": 125.75,
+    "lat": 39.03,
+    "place": "North Korea",
+    "arc": null,
+    "global": false,
+    "metric": "6.3 USD billion",
+    "metricName": "Cryptocurrency reported stolen",
+    "source": {
+      "label": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/11/28/tech/north-korea-money-laundering-binance/"
+    },
+    "checked": "2026-11-28",
+    "auto": true,
+    "limitations": "Attribution rests on US authorities and researchers, and the end use of the funds is not established. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261128-japan-nuclear-sub-debate",
+    "date": "2026-11-28",
+    "era": "daily",
+    "group": "War / conflict",
+    "sub": "Alliances and military capacity",
+    "dir": "Contextual",
+    "mag": 1,
+    "title": "Japan expected to open formal debate on nuclear-powered submarines",
+    "note": "Japan's year-end security documents are expected to say the government will consider and reach a conclusion on nuclear submarines. Such a step could shift the regional military balance and draw reactions from neighbors.",
+    "mechanisms": [
+      "security-dilemma",
+      "power-transition"
+    ],
+    "countries": [
+      "Japan"
+    ],
+    "lon": 139.69,
+    "lat": 35.68,
+    "place": "Tokyo",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/11/28/japan/japan-nuclear-submarines-security-documents/"
+    },
+    "checked": "2026-11-28",
+    "auto": true,
+    "limitations": "The wording is anticipated and not yet published, and no decision to acquire submarines has been reported. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261128-taiwan-local-elections-taipei",
+    "date": "2026-11-28",
+    "era": "daily",
+    "group": "Political",
+    "sub": "Domestic institutions and legitimacy",
+    "dir": "Contextual",
+    "mag": 1,
+    "title": "Taiwan's opposition holds the Taipei mayoralty in local elections",
+    "note": "The source reports that the opposition party won re-election in the Taipei mayoral race as voters chose local leaders across Taiwan. The balance between parties bears on future cross-strait policy.",
+    "mechanisms": [
+      "domestic-incentives"
+    ],
+    "countries": [
+      "Taiwan",
+      "China"
+    ],
+    "lon": 121.56,
+    "lat": 25.04,
+    "place": "Taipei",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss"
+    },
+    "checked": "2026-11-28",
+    "auto": true,
+    "limitations": "A local race does not by itself show national voter views on relations with China. Drafted by an automated daily job from the linked report; not yet reviewed."
+  }
+]

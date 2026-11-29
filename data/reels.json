@@ -1,16 +1,33 @@
 [
  {
+  "date": "2026-11-29",
+  "count": 6,
+  "auto": 6,
+  "url": "https://craigmerry.com/date-the-war/#day@2026-11-29@reel",
+  "titles": [
+   "Saudi-led coalition urges Houthis to join UN peace plan",
+   "Swiss voters appear to back easing arms export rules, exit polls suggest",
+   "Ukraine says it is ready for a ceasefire along the current front line",
+   "South Korea's spy agency denies offering China intelligence on Taiwan",
+   "Ship burns off Oman near the Strait of Hormuz",
+   "Thousands are missing in Sudan as war splits families"
+  ]
+ },
+ {
   "date": "2026-11-28",
-  "count": 9,
-  "auto": 9,
+  "count": 12,
+  "auto": 12,
   "url": "https://craigmerry.com/date-the-war/#day@2026-11-28@reel",
   "titles": [
    "Yemen fighting continues as UN warns of emergency hunger",
    "Italy and Kuwait link Iranian drone to strike that killed Italians",
    "Russian attacks kill 10 and injure 55 across Ukraine in a day",
+   "Ukraine reports strikes on a Rostov refinery and a distant pipeline hub",
    "War and weak health care compound Congo's deadliest Ebola outbreak",
+   "Israeli strike on Gaza medical clinic kills two staff, aid group says",
    "North Korean launderers move proceeds of a record crypto theft",
    "US aircraft fire on a ship trying to run the Iran blockade",
+   "Pakistan sends troops to bolster Saudi defenses against Houthi attacks",
    "Japan expected to open formal debate on nuclear-powered submarines",
    "Russian flotilla bound for Libya turns back after a warship sinks",
    "Taiwan's opposition holds the Taipei mayoralty in local elections"
@@ -1286,16 +1303,6 @@
   "url": "https://craigmerry.com/date-the-war/#day@2026-07-25@reel",
   "titles": [
    "Ukraine alleges plans for additional North Korean deployment"
-  ]
- },
- {
-  "date": "2026-07-21",
-  "count": 2,
-  "auto": 0,
-  "url": "https://craigmerry.com/date-the-war/#day@2026-07-21@reel",
-  "titles": [
-   "China and Philippines summon envoys after maritime encounter",
-   "IEA reports substantial emergency-stock drawdown"
   ]
  }
 ]

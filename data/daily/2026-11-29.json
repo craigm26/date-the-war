@@ -1,0 +1,325 @@
+[
+  {
+    "id": "d-20261129-pakistan-troops-saudi",
+    "date": "2026-11-28",
+    "era": "daily",
+    "group": "War / conflict",
+    "sub": "Alliances and military capacity",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Pakistan sends troops to bolster Saudi defenses against Houthi attacks",
+    "note": "Pakistan's military says it is sending troops to strengthen Saudi Arabia's defenses amid attacks by Yemen's Iran-backed Houthi rebels. An outside military joining the defense raises the risk that the conflict widens.",
+    "mechanisms": [
+      "alliance-entanglement",
+      "security-dilemma"
+    ],
+    "countries": [
+      "Pakistan",
+      "Saudi Arabia",
+      "Yemen"
+    ],
+    "lon": 46.7,
+    "lat": 24.7,
+    "place": "Saudi Arabia",
+    "arc": [
+      [
+        73.05,
+        33.69
+      ],
+      [
+        46.7,
+        24.7
+      ]
+    ],
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "NPR",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+    },
+    "checked": "2026-11-29",
+    "auto": true,
+    "limitations": "The item gives no troop numbers or rules of engagement. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261129-coalition-urges-un-plan",
+    "date": "2026-11-29",
+    "era": "daily",
+    "group": "Political",
+    "sub": "Diplomacy and crisis management",
+    "dir": "De-escalatory",
+    "mag": 2,
+    "title": "Saudi-led coalition urges Houthis to join UN peace plan",
+    "note": "A spokesperson for the Saudi-led coalition says the best solution is political and that the war can end if the Houthis join the UN plan. The appeal signals a stated route to talks while fighting continues.",
+    "mechanisms": [
+      "commitment-problem",
+      "private-information"
+    ],
+    "countries": [
+      "Saudi Arabia",
+      "Yemen"
+    ],
+    "lon": 46.7,
+    "lat": 24.7,
+    "place": "Riyadh",
+    "arc": [
+      [
+        46.7,
+        24.7
+      ],
+      [
+        44.2,
+        15.35
+      ]
+    ],
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss"
+    },
+    "checked": "2026-11-29",
+    "auto": true,
+    "limitations": "This is one party's public position; the item does not report a Houthi response, and the coalition has also publicized new strikes. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261129-ukraine-ceasefire-front-line",
+    "date": "2026-11-29",
+    "era": "daily",
+    "group": "Political",
+    "sub": "Diplomacy and crisis management",
+    "dir": "De-escalatory",
+    "mag": 2,
+    "title": "Ukraine says it is ready for a ceasefire along the current front line",
+    "note": "Ukraine's president says a ceasefire along the current front would be a very big compromise but that Kyiv is ready for diplomacy. It is a public statement of terms on which fighting could pause.",
+    "mechanisms": [
+      "indivisible-issues",
+      "commitment-problem"
+    ],
+    "countries": [
+      "Ukraine",
+      "Russia"
+    ],
+    "lon": 30.52,
+    "lat": 50.45,
+    "place": "Kyiv",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Kyiv Independent",
+      "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/"
+    },
+    "checked": "2026-11-29",
+    "auto": true,
+    "limitations": "The item reports no Russian acceptance or agreed conditions. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261128-ukraine-rostov-refinery",
+    "date": "2026-11-28",
+    "era": "daily",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 4,
+    "title": "Ukraine reports strikes on a Rostov refinery and a distant pipeline hub",
+    "note": "Ukraine's Defense Ministry reports strikes on an oil refinery in Rostov Oblast and a key pipeline hub, citing a range of over 1,300 km from the front. It says the aim is to deplete the fuel that powers Russia's war.",
+    "mechanisms": [
+      "steps-to-war"
+    ],
+    "countries": [
+      "Ukraine",
+      "Russia"
+    ],
+    "lon": 39.9,
+    "lat": 47.8,
+    "place": "Rostov Oblast",
+    "arc": [
+      [
+        30.52,
+        50.45
+      ],
+      [
+        39.9,
+        47.8
+      ]
+    ],
+    "global": false,
+    "metric": "over 1,300 km",
+    "metricName": "reported distance from the front lines",
+    "source": {
+      "label": "Kyiv Independent",
+      "url": "https://kyivindependent.com/fire-reported-near-oil-refinery-in-russias-rostov-oblast-amid-ukrainian-drone-attack/"
+    },
+    "checked": "2026-11-29",
+    "auto": true,
+    "limitations": "The account rests on Ukrainian official claims and the extent of damage is not independently established. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261129-swiss-arms-export-vote",
+    "date": "2026-11-29",
+    "era": "daily",
+    "group": "War / conflict",
+    "sub": "Alliances and military capacity",
+    "dir": "Mixed",
+    "mag": 2,
+    "title": "Swiss voters appear to back easing arms export rules, exit polls suggest",
+    "note": "Exit polls suggest approval for allowing arms sales to 36 Western countries even if they are at war. The change would expand supply options for those states, while opponents warn it threatens Swiss neutrality.",
+    "mechanisms": [
+      "domestic-incentives",
+      "security-dilemma"
+    ],
+    "countries": [
+      "Switzerland"
+    ],
+    "lon": 7.45,
+    "lat": 46.95,
+    "place": "Bern",
+    "arc": null,
+    "global": false,
+    "metric": "36 countries",
+    "metricName": "Western countries eligible for arms sales under the change",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+    },
+    "checked": "2026-11-29",
+    "auto": true,
+    "limitations": "The result rests on exit polls and is not a final count. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261129-ship-fire-off-oman",
+    "date": "2026-11-29",
+    "era": "daily",
+    "group": "Economic",
+    "sub": "Energy and maritime chokepoints",
+    "dir": "Contextual",
+    "mag": 1,
+    "title": "Ship burns off Oman near the Strait of Hormuz",
+    "note": "Videos posted online show flames rising from a ship off Oman near the Strait of Hormuz. Incidents near this oil and gas route matter for shipping risk during the regional conflict.",
+    "mechanisms": [],
+    "countries": [
+      "Oman"
+    ],
+    "lon": 56.6,
+    "lat": 26.3,
+    "place": "Off Oman, near Strait of Hormuz",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss"
+    },
+    "checked": "2026-11-29",
+    "auto": true,
+    "limitations": "Online video does not establish the cause, the vessel's identity or any responsible party. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261128-gaza-clinic-strike",
+    "date": "2026-11-28",
+    "era": "daily",
+    "group": "Social",
+    "sub": "Humanitarian consequences",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Israeli strike on Gaza medical clinic kills two staff, aid group says",
+    "note": "A medical charity says two staff were killed in an Israeli strike on a clinic, which the World Health Organization condemned. Israel's military says it targeted Hamas fighters.",
+    "mechanisms": [],
+    "countries": [
+      "Israel",
+      "Palestine"
+    ],
+    "lon": 34.45,
+    "lat": 31.5,
+    "place": "Gaza",
+    "arc": [
+      [
+        34.78,
+        32.08
+      ],
+      [
+        34.45,
+        31.5
+      ]
+    ],
+    "global": false,
+    "metric": "2 people",
+    "metricName": "clinic staff reported killed",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+    },
+    "checked": "2026-11-29",
+    "auto": true,
+    "limitations": "The aid group and the Israeli military give differing accounts of the target. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261129-sudan-missing",
+    "date": "2026-11-29",
+    "era": "daily",
+    "group": "Social",
+    "sub": "Humanitarian consequences",
+    "dir": "Contextual",
+    "mag": 1,
+    "title": "Thousands are missing in Sudan as war splits families",
+    "note": "A feature reports that thousands of Sudanese have disappeared amid displacement and detentions in a war that has divided the country. Unresolved disappearances add to civilian harm and can complicate later reconciliation.",
+    "mechanisms": [
+      "state-weakness"
+    ],
+    "countries": [
+      "Sudan"
+    ],
+    "lon": 32.53,
+    "lat": 15.5,
+    "place": "Sudan",
+    "arc": null,
+    "global": false,
+    "metric": "thousands of people",
+    "metricName": "people reported missing",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss"
+    },
+    "checked": "2026-11-29",
+    "auto": true,
+    "limitations": "The item gives no precise count and does not attribute individual cases in its summary. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261129-korea-china-intel-denial",
+    "date": "2026-11-29",
+    "era": "daily",
+    "group": "War / conflict",
+    "sub": "Interstate tensions and proxy support",
+    "dir": "Contextual",
+    "mag": 1,
+    "title": "South Korea's spy agency denies offering China intelligence on Taiwan",
+    "note": "South Korea's spy agency denies reports that it offered China intelligence on Taiwan, with media also reporting an offer to halt counterintelligence work to secure an informant's release. The allegation touches on trust among regional security actors.",
+    "mechanisms": [
+      "private-information"
+    ],
+    "countries": [
+      "South Korea",
+      "China",
+      "Taiwan"
+    ],
+    "lon": 126.98,
+    "lat": 37.57,
+    "place": "Seoul",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/south-korea-china-intelligence-taiwan/"
+    },
+    "checked": "2026-11-29",
+    "auto": true,
+    "limitations": "The claims come from media reports that the agency denies. Drafted by an automated daily job from the linked report; not yet reviewed."
+  }
+]

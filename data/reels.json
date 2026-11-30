@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-11-30",
+  "count": 8,
+  "auto": 8,
+  "url": "https://craigmerry.com/date-the-war/#day@2026-11-30@reel",
+  "titles": [
+   "Russian attacks kill 5 in Ukraine as a drone strikes near the Polish border",
+   "Estonia orders its border points with Russia shut from December 1",
+   "Experts see repeat Iranian strikes as a bid to deter Hormuz shipping",
+   "North Korea orders Swiss diplomats out weeks after their mission reopened",
+   "Israel clears a stabilisation force to enter Gaza",
+   "Houthis say they sent a peace proposal to Oman for mediation with Saudi Arabia",
+   "Japan weighs dropping a nonnuclear reference from arms transfer rules",
+   "Senegal's president threatens to dissolve parliament amid budget dispute"
+  ]
+ },
+ {
   "date": "2026-11-29",
   "count": 6,
   "auto": 6,
@@ -35,14 +51,15 @@
  },
  {
   "date": "2026-11-27",
-  "count": 8,
-  "auto": 8,
+  "count": 9,
+  "auto": 9,
   "url": "https://craigmerry.com/date-the-war/#day@2026-11-27@reel",
   "titles": [
    "Ukraine stops electricity exports as Russian attacks strain its grid",
    "Chinese military tests new Taiwan landing tactics in coastal drills",
    "Four EU states complicate a 45 billion loan for Ukraine",
    "Guinea-Bissau's military leaders delay return to civilian rule until 2028",
+   "UN monitors warn thousands of homes face seizure in occupied Ukraine",
    "Saudi strike reportedly kills 11 civilians in Yemen's Taiz",
    "UN warns famine will rise as conflict and El Nino add new hotspots",
    "US tariff plan could lift rates on most Japanese goods to 15 percent",
@@ -1294,15 +1311,6 @@
   "url": "https://craigmerry.com/date-the-war/#day@2026-07-31@reel",
   "titles": [
    "Displacement persists after Cambodia-Thailand fighting"
-  ]
- },
- {
-  "date": "2026-07-25",
-  "count": 1,
-  "auto": 0,
-  "url": "https://craigmerry.com/date-the-war/#day@2026-07-25@reel",
-  "titles": [
-   "Ukraine alleges plans for additional North Korean deployment"
   ]
  }
 ]

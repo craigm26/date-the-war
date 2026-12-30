@@ -1,0 +1,271 @@
+[
+  {
+    "id": "d-20261230-new-year-truce",
+    "date": "2026-12-30",
+    "era": "daily",
+    "group": "Political",
+    "sub": "Diplomacy and crisis management",
+    "dir": "De-escalatory",
+    "mag": 2,
+    "title": "A 48-hour New Year ceasefire between Russia and Ukraine takes effect",
+    "note": "The truce is due to hold until the evening of 1 January and follows deadly strikes by both sides. It is the second 48-hour pause and tests whether short truces can be observed.",
+    "mechanisms": [
+      "commitment-problem"
+    ],
+    "countries": [
+      "Russia",
+      "Ukraine"
+    ],
+    "lon": 37,
+    "lat": 48.5,
+    "place": "Ukraine front",
+    "arc": null,
+    "global": false,
+    "metric": "48 hours",
+    "metricName": "announced length of the ceasefire",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    "checked": "2026-12-30",
+    "auto": true,
+    "limitations": "The report covers the start of the truce and cannot show whether it is being observed. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261230-china-taiwan-report",
+    "date": "2026-12-30",
+    "era": "daily",
+    "group": "War / conflict",
+    "sub": "Interstate tensions and proxy support",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Pentagon report says China is advancing its options for invading Taiwan",
+    "note": "The US Defense Department report also hinted that its earlier estimate of 1,000 Chinese nuclear warheads by 2030 is now in question. Its assessment shapes how both powers judge the military balance over Taiwan.",
+    "mechanisms": [
+      "security-dilemma",
+      "power-transition",
+      "private-information"
+    ],
+    "countries": [
+      "China",
+      "Taiwan",
+      "United States"
+    ],
+    "lon": 119.5,
+    "lat": 24,
+    "place": "Taiwan Strait",
+    "arc": [
+      [
+        116.4,
+        39.9
+      ],
+      [
+        121,
+        23.7
+      ]
+    ],
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026-taiwan/"
+    },
+    "checked": "2026-12-30",
+    "auto": true,
+    "limitations": "This is one government's assessment and the summary does not say in which direction the warhead estimate may change. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261230-nk-cuba-us",
+    "date": "2026-12-30",
+    "era": "daily",
+    "group": "Political",
+    "sub": "Diplomacy and crisis management",
+    "dir": "Mixed",
+    "mag": 2,
+    "title": "North Korea's leader condemns Cuba strike but voices goodwill to US president",
+    "note": "State media reports that the North Korean leader denounced the US strike on Cuba while saying he still has good feelings toward the US president. The message keeps a diplomatic opening alongside criticism of US use of force.",
+    "mechanisms": [
+      "private-information",
+      "misperception"
+    ],
+    "countries": [
+      "North Korea",
+      "United States",
+      "Cuba"
+    ],
+    "lon": 125.75,
+    "lat": 39.03,
+    "place": "Pyongyang",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Yonhap",
+      "url": "https://en.yna.co.kr/view/AEN20261230001152315"
+    },
+    "checked": "2026-12-30",
+    "auto": true,
+    "limitations": "The statement comes through North Korean state media and does not show any change in policy. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261230-cuba-us-talks",
+    "date": "2026-12-29",
+    "era": "daily",
+    "group": "Political",
+    "sub": "Diplomacy and crisis management",
+    "dir": "Mixed",
+    "mag": 2,
+    "title": "US president hails Cuba talks as other states warn against more strikes",
+    "note": "Washington says its attack was justified by a military threat, a claim Havana rejects and analysts question. Reported talks suggest a channel remains open while the risk of further strikes is still debated.",
+    "mechanisms": [
+      "private-information",
+      "misperception"
+    ],
+    "countries": [
+      "United States",
+      "Cuba"
+    ],
+    "lon": -82.37,
+    "lat": 23.11,
+    "place": "Havana",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/trump-cuba-talks-strikes/"
+    },
+    "checked": "2026-12-30",
+    "auto": true,
+    "limitations": "The positive account of the talks is the US side's and the summary gives no terms. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261230-us-munitions",
+    "date": "2026-12-30",
+    "era": "daily",
+    "group": "War / conflict",
+    "sub": "Alliances and military capacity",
+    "dir": "Contextual",
+    "mag": 1,
+    "title": "Report finds US needs years to replace weapons spent on Iran",
+    "note": "A secret report estimated it would take five to 10 years to replenish offensive weapons used in the first weeks of the bombing campaign. Depleted stocks can limit capacity to deter or fight elsewhere.",
+    "mechanisms": [
+      "power-transition",
+      "private-information"
+    ],
+    "countries": [
+      "United States",
+      "Iran"
+    ],
+    "lon": -77.04,
+    "lat": 38.9,
+    "place": "Washington",
+    "arc": null,
+    "global": false,
+    "metric": "5 to 10 years",
+    "metricName": "estimated time to replenish expended offensive weapons",
+    "source": {
+      "label": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/secret-report-air-force-iran-war/"
+    },
+    "checked": "2026-12-30",
+    "auto": true,
+    "limitations": "The report is secret and its findings are known only through press reporting. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261230-sudan-wfp-cuts",
+    "date": "2026-12-29",
+    "era": "daily",
+    "group": "Environmental",
+    "sub": "Food security and climate stress",
+    "dir": "Escalatory",
+    "mag": 4,
+    "title": "Funding gap forces UN food agency to cut aid to 900,000 people in Sudan",
+    "note": "The World Food Programme says it slashed assistance last month, including in areas at risk of famine. Less food aid in a war zone can deepen displacement and instability.",
+    "mechanisms": [
+      "state-weakness"
+    ],
+    "countries": [
+      "Sudan"
+    ],
+    "lon": 30.2,
+    "lat": 15.5,
+    "place": "Sudan",
+    "arc": null,
+    "global": false,
+    "metric": "900,000 people",
+    "metricName": "people whose food assistance was cut",
+    "source": {
+      "label": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169086"
+    },
+    "checked": "2026-12-30",
+    "auto": true,
+    "limitations": "The summary does not separate reduced rations from assistance ended entirely. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261230-yemen-displacement",
+    "date": "2026-12-29",
+    "era": "daily",
+    "group": "Social",
+    "sub": "Population and migration",
+    "dir": "Escalatory",
+    "mag": 4,
+    "title": "Displacement in Yemen passes 450,000 people since August",
+    "note": "The UN migration agency counts an increase of more than 53,000 in the past three weeks. The pace indicates that the fighting is still uprooting civilians.",
+    "mechanisms": [
+      "state-weakness"
+    ],
+    "countries": [
+      "Yemen"
+    ],
+    "lon": 44.2,
+    "lat": 15,
+    "place": "Yemen",
+    "arc": null,
+    "global": false,
+    "metric": "more than 450,000 people",
+    "metricName": "people displaced since the start of August",
+    "source": {
+      "label": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169087"
+    },
+    "checked": "2026-12-30",
+    "auto": true,
+    "limitations": "Displacement tracking in active conflict is likely incomplete. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261230-afghanistan-needs",
+    "date": "2026-12-28",
+    "era": "daily",
+    "group": "Social",
+    "sub": "Humanitarian consequences",
+    "dir": "Contextual",
+    "mag": 3,
+    "title": "UN expects over 16 million Afghans to need aid in 2027",
+    "note": "The UN aid coordination office warns that 7.5 million of them face extreme, overlapping needs. Deprivation on this scale adds to pressure on a fragile state and its neighbours.",
+    "mechanisms": [
+      "state-weakness"
+    ],
+    "countries": [
+      "Afghanistan"
+    ],
+    "lon": 67.7,
+    "lat": 33.9,
+    "place": "Afghanistan",
+    "arc": null,
+    "global": false,
+    "metric": "more than 16 million people",
+    "metricName": "people expected to need humanitarian assistance in 2027",
+    "source": {
+      "label": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169082"
+    },
+    "checked": "2026-12-30",
+    "auto": true,
+    "limitations": "This is a forward projection, not a count of current need. Drafted by an automated daily job from the linked report; not yet reviewed."
+  }
+]

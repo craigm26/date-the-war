@@ -657,7 +657,7 @@
     ],
     "lon": 43.76,
     "lat": 16.94,
-    "place": "Saada, Yemen",
+    "place": "Saada, Houthi-held Yemen",
     "arc": null,
     "global": false,
     "metric": "at least 57 people",
@@ -1563,7 +1563,7 @@
     ],
     "lon": 43.25,
     "lat": 13.32,
-    "place": "Mocha, Yemen",
+    "place": "Mocha, on the Red Sea coast of Yemen",
     "arc": null,
     "global": false,
     "metric": "15 to 37 people",
@@ -1657,7 +1657,7 @@
     ],
     "lon": 39.17,
     "lat": 21.48,
-    "place": "Jeddah, Saudi Arabia",
+    "place": "Jeddah, on the Red Sea coast",
     "arc": [
       [
         44.2,

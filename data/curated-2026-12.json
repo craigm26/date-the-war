@@ -1,0 +1,1784 @@
+[
+  {
+    "id": "c-20261201-russia-daytime-strike-kyiv-cherkasy",
+    "date": "2026-12-01",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 4,
+    "title": "Russia hits a key Dnipro bridge at Cherkasy and kills five in Kyiv by day",
+    "note": "Ukraine's president said Russia used four ballistic missiles, 36 cruise missiles and up to 100 drones in a daytime attack that struck one of the country's largest Dnipro crossings. Kyiv authorities reported five dead and 54 injured, and shrapnel hit the UK ambassador's residence.",
+    "mechanisms": [
+      "commitment-problem"
+    ],
+    "countries": [
+      "Ukraine",
+      "Russia"
+    ],
+    "lon": 32.06,
+    "lat": 49.44,
+    "place": "Cherkasy, Ukraine",
+    "arc": [
+      [
+        37.6,
+        55.8
+      ],
+      [
+        32.06,
+        49.44
+      ]
+    ],
+    "global": false,
+    "metric": "about 140 missiles and drones",
+    "metricName": "used in the attack, per Ukraine",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Weapon counts are from Ukrainian officials; bridge damage is not independently assessed."
+  },
+  {
+    "id": "c-20261201-north-korea-china-first-state-visit",
+    "date": "2026-12-01",
+    "era": "2026",
+    "group": "Political",
+    "sub": "Diplomacy and crisis management",
+    "dir": "Mixed",
+    "mag": 2,
+    "title": "North Korea's leader makes the first state visit to China since 1982",
+    "note": "The two leaders agreed to further political and economic collaboration, according to North Korean state media, and China's president pledged firm support. Earlier trips were called working visits and often kept secret until they were over.",
+    "mechanisms": [
+      "alliance-entanglement"
+    ],
+    "countries": [
+      "China",
+      "North Korea"
+    ],
+    "lon": 116.4,
+    "lat": 39.9,
+    "place": "Beijing, China",
+    "arc": [
+      [
+        125.75,
+        39.03
+      ],
+      [
+        116.4,
+        39.9
+      ]
+    ],
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Accounts of the talks come from the two states' own media."
+  },
+  {
+    "id": "c-20261202-uae-leaves-sudan-quad",
+    "date": "2026-12-02",
+    "era": "2026",
+    "group": "Political",
+    "sub": "Diplomacy and crisis management",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "UAE quits the four-country group trying to end the war in Sudan",
+    "note": "The United Arab Emirates withdrew with immediate effect from the group it shared with the United States, Saudi Arabia and Egypt, saying its priorities, including an unconditional ceasefire, had not won consensus. Washington urged a ceasefire in Sudan as the main mediating group lost a member.",
+    "mechanisms": [
+      "commitment-problem",
+      "alliance-entanglement"
+    ],
+    "countries": [
+      "Sudan",
+      "United Arab Emirates"
+    ],
+    "lon": 32.5,
+    "lat": 15.6,
+    "place": "Khartoum, Sudan",
+    "arc": [
+      [
+        54.4,
+        24.45
+      ],
+      [
+        32.5,
+        15.6
+      ]
+    ],
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+    },
+    "checked": "2026-12-30",
+    "limitations": "The reasons are the UAE's own account; Sudan's army has long accused it of backing the other side."
+  },
+  {
+    "id": "c-20261202-un-horn-famine-flashing-red",
+    "date": "2026-12-02",
+    "era": "2026",
+    "group": "Environmental",
+    "sub": "Food security and climate stress",
+    "dir": "Contextual",
+    "mag": 3,
+    "title": "UN chief says famine signs are flashing red in Somalia, South Sudan and Sudan",
+    "note": "The UN secretary-general said conflict, El Nino shocks and soaring food prices are pushing millions toward starvation while funding dries up. More than 19 million people in Sudan face acute food insecurity and more than half of South Sudan's people face crisis hunger or worse.",
+    "mechanisms": [
+      "state-weakness"
+    ],
+    "countries": [
+      "Sudan",
+      "South Sudan",
+      "Somalia"
+    ],
+    "lon": 31.6,
+    "lat": 7.5,
+    "place": "Horn of Africa",
+    "arc": null,
+    "global": false,
+    "metric": "more than 19 million people",
+    "metricName": "acutely food insecure in Sudan",
+    "source": {
+      "label": "UN News",
+      "url": "https://news.un.org/en/story/2026/12/1168919"
+    },
+    "checked": "2026-12-30",
+    "limitations": "A warning about risk, not a famine declaration for all three countries."
+  },
+  {
+    "id": "c-20261203-kyiv-shopping-centre-strike",
+    "date": "2026-12-03",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 4,
+    "title": "Russian strike on a Kyiv shopping centre kills at least five, a day after 25 died",
+    "note": "The strike on the Obolon district continued a run of daytime attacks on the capital; 25 people had been killed across Ukraine the day before. The BBC reports that fast jet-powered drones and missiles have overwhelmed air defences.",
+    "mechanisms": [
+      "commitment-problem"
+    ],
+    "countries": [
+      "Ukraine",
+      "Russia"
+    ],
+    "lon": 30.5,
+    "lat": 50.51,
+    "place": "Kyiv, Ukraine",
+    "arc": [
+      [
+        37.6,
+        55.8
+      ],
+      [
+        30.5,
+        50.51
+      ]
+    ],
+    "global": false,
+    "metric": "25 people",
+    "metricName": "killed across Ukraine on 2 December",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Early casualty figures from local officials."
+  },
+  {
+    "id": "c-20261203-el-nino-strongest-on-record",
+    "date": "2026-12-03",
+    "era": "2026",
+    "group": "Environmental",
+    "sub": "Food security and climate stress",
+    "dir": "Contextual",
+    "mag": 2,
+    "title": "El Nino is the strongest on record; November passes 2 C above pre-industrial",
+    "note": "The UN weather agency declared the event the strongest since records began, with provisional data showing November was the first month more than 2 C above late 1800s levels. It is linked to flooding in Peru and drought in Central America, and is expected to last well into 2027.",
+    "mechanisms": [
+      "state-weakness"
+    ],
+    "countries": [],
+    "lon": 0,
+    "lat": 20,
+    "place": "Global",
+    "arc": null,
+    "global": true,
+    "metric": "more than 2 C",
+    "metricName": "above pre-industrial, November 2026",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o"
+    },
+    "checked": "2026-12-30",
+    "limitations": "The November figure is provisional and covers a single month."
+  },
+  {
+    "id": "c-20261203-sarov-nuclear-centre-explosion",
+    "date": "2026-12-03",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Nuclear weapons and arms control",
+    "dir": "Contextual",
+    "mag": 1,
+    "title": "Explosion at Russia's Sarov nuclear weapons research centre kills five",
+    "note": "Officials said a powder charge self-detonated in a part of the site producing regular ammunition and that there was no threat to people or the environment. Sarov is a closed town where Russian nuclear weapons are developed.",
+    "mechanisms": [],
+    "countries": [
+      "Russia"
+    ],
+    "lon": 43.33,
+    "lat": 54.93,
+    "place": "Sarov, Russia",
+    "arc": null,
+    "global": false,
+    "metric": "5 people",
+    "metricName": "killed",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo"
+    },
+    "checked": "2026-12-30",
+    "limitations": "The cause and the radiation assurance rest on Russian official statements; access to the town is restricted."
+  },
+  {
+    "id": "c-20261204-hormuz-dual-blockade-attacks-rise",
+    "date": "2026-12-04",
+    "era": "2026",
+    "group": "Economic",
+    "sub": "Energy and maritime chokepoints",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Iran steps up ship attacks in Hormuz as rival blockades harden",
+    "note": "Tehran has increased attacks on vessels crossing the strait without its permission, and its security council chief said it stays closed until seven Iranian conditions are met. The US president defended the American blockade of Iranian ports. A June memorandum to reopen the strait has fallen apart.",
+    "mechanisms": [
+      "commitment-problem",
+      "steps-to-war"
+    ],
+    "countries": [
+      "Iran",
+      "United States"
+    ],
+    "lon": 56.4,
+    "lat": 26.5,
+    "place": "Strait of Hormuz",
+    "arc": [
+      [
+        56.27,
+        27.18
+      ],
+      [
+        56.4,
+        26.3
+      ]
+    ],
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
+    },
+    "checked": "2026-12-30",
+    "limitations": "An analysis piece; responsibility for individual ship attacks is often contested."
+  },
+  {
+    "id": "c-20261205-china-space-interceptor-confirmed",
+    "date": "2026-12-05",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Nuclear weapons and arms control",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "US Pacific commander says China fired a weapon from orbit, a first",
+    "note": "The commander confirmed that a Chinese satellite launched an interceptor at a missile fired from Earth in an October test, and called it a challenge the US must answer. An orbital weapon used against missiles could unsettle nuclear deterrence.",
+    "mechanisms": [
+      "security-dilemma",
+      "power-transition"
+    ],
+    "countries": [
+      "China",
+      "United States"
+    ],
+    "lon": 104,
+    "lat": 35.5,
+    "place": "China",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "The War Zone",
+      "url": "https://twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general"
+    },
+    "checked": "2026-12-30",
+    "limitations": "A US military account; China has not acknowledged the test and whether the target was hit is not established."
+  },
+  {
+    "id": "c-20261205-china-philippines-water-cannon-luzon",
+    "date": "2026-12-05",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate tensions and proxy support",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "China fires water cannon at a Philippine ship off northern Luzon",
+    "note": "The Philippine Coast Guard said a Chinese cutter shielding a research ship crossed its vessel's bow at least 11 times in under two hours. The encounter took place in waters near Taiwan.",
+    "mechanisms": [
+      "steps-to-war",
+      "misperception"
+    ],
+    "countries": [
+      "Philippines",
+      "China"
+    ],
+    "lon": 121,
+    "lat": 19.3,
+    "place": "Off northern Luzon, Philippines",
+    "arc": null,
+    "global": false,
+    "metric": "11 crossings",
+    "metricName": "of the Philippine ship's bow, per Manila",
+    "source": {
+      "label": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/philippines-china-water-cannon/"
+    },
+    "checked": "2026-12-30",
+    "limitations": "The details are the Philippine Coast Guard's account."
+  },
+  {
+    "id": "c-20261206-israel-kills-hamas-military-chief",
+    "date": "2026-12-06",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Non-state conflict and state capacity",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Israel kills the head of Hamas's military wing in Gaza City",
+    "note": "Six people died in the overnight strike on an apartment building, according to Gaza's health ministry, and Hamas confirmed the death. He was the fifth commander of the wing since the war began in October 2023; the strike came while a ceasefire plan was nominally in force.",
+    "mechanisms": [
+      "commitment-problem"
+    ],
+    "countries": [
+      "Israel",
+      "Palestine"
+    ],
+    "lon": 34.45,
+    "lat": 31.52,
+    "place": "Gaza City",
+    "arc": null,
+    "global": false,
+    "metric": "6 people",
+    "metricName": "killed, per the Gaza health ministry",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Reports that children were among the dead were not confirmed at the time."
+  },
+  {
+    "id": "c-20261206-houthi-drone-faisaliah-tower",
+    "date": "2026-12-06",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Houthi drone hits the Faisaliah skyscraper in central Riyadh",
+    "note": "The Houthis said they targeted the tower in response to Saudi strikes in Yemen; Saudi civil defence confirmed a drone attack on an office tower. It was the second hit on a Riyadh high-rise in days, moving the war into the centre of the Saudi capital.",
+    "mechanisms": [
+      "steps-to-war"
+    ],
+    "countries": [
+      "Saudi Arabia",
+      "Yemen"
+    ],
+    "lon": 46.69,
+    "lat": 24.69,
+    "place": "Riyadh, Saudi Arabia",
+    "arc": [
+      [
+        44.2,
+        15.35
+      ],
+      [
+        46.69,
+        24.69
+      ]
+    ],
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/world/gulf/saudi-arabia-riyadh-tower-attack-houthis-december-6"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Both accounts come from parties to the war."
+  },
+  {
+    "id": "c-20261207-pakistan-afghanistan-exchange-strikes",
+    "date": "2026-12-07",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 4,
+    "title": "Pakistan strikes Nimroz; Afghanistan says it bombed Balochistan in return",
+    "note": "Pakistan said it killed more than three dozen militants linked to an attack that killed eight people in Balochistan; an Afghan official said three soldiers died. Afghanistan's defence ministry then claimed air strikes on an intelligence facility in Nushki.",
+    "mechanisms": [
+      "steps-to-war",
+      "misperception"
+    ],
+    "countries": [
+      "Pakistan",
+      "Afghanistan"
+    ],
+    "lon": 62.0,
+    "lat": 31.0,
+    "place": "Nimroz, Afghanistan",
+    "arc": [
+      [
+        67,
+        30.2
+      ],
+      [
+        62,
+        31
+      ]
+    ],
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Neither side's casualty claims could be independently verified."
+  },
+  {
+    "id": "c-20261209-houthi-kingdom-tower-13-injured",
+    "date": "2026-12-09",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Houthi missile attack hits Riyadh's Kingdom Tower and injures 13",
+    "note": "Saudi civil defence said seven citizens and six foreign residents were hurt. The coalition said it intercepted two ballistic missiles aimed at the capital and that a tower was damaged.",
+    "mechanisms": [
+      "steps-to-war"
+    ],
+    "countries": [
+      "Saudi Arabia",
+      "Yemen"
+    ],
+    "lon": 46.67,
+    "lat": 24.71,
+    "place": "Riyadh, Saudi Arabia",
+    "arc": [
+      [
+        44.2,
+        15.35
+      ],
+      [
+        46.67,
+        24.71
+      ]
+    ],
+    "global": false,
+    "metric": "13 people",
+    "metricName": "injured",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+    },
+    "checked": "2026-12-30",
+    "limitations": "It is not clear whether the tower was hit by a missile or by interception debris."
+  },
+  {
+    "id": "c-20261210-israel-new-government-sworn-in",
+    "date": "2026-12-10",
+    "era": "2026",
+    "group": "Political",
+    "sub": "Domestic institutions and legitimacy",
+    "dir": "Mixed",
+    "mag": 2,
+    "title": "Israel's parliament votes in a new government, ending the previous coalition",
+    "note": "A retired general was sworn in as prime minister after a 58 to 50 vote, disbanding the most nationalist and religious government in Israeli history. The new leader has promised a public inquiry into the October 2023 attack, support for the US plan for Gaza and action against settler violence.",
+    "mechanisms": [
+      "domestic-incentives"
+    ],
+    "countries": [
+      "Israel"
+    ],
+    "lon": 35.2,
+    "lat": 31.78,
+    "place": "Jerusalem",
+    "arc": null,
+    "global": false,
+    "metric": "58 to 50",
+    "metricName": "confidence vote",
+    "source": {
+      "label": "Scripps News",
+      "url": "https://www.scrippsnews.com/world/eisenkot-wins-vote-to-become-israels-prime-minister-unseating-netanyahu"
+    },
+    "checked": "2026-12-30",
+    "limitations": "A narrow vote that relied on lawmakers outside the coalition; pledges are not yet policy."
+  },
+  {
+    "id": "c-20261211-russian-attacks-29-dead-kyiv-car-bomb",
+    "date": "2026-12-11",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 4,
+    "title": "Russian attacks kill 29 in Ukraine; a car bomb in Kyiv kills three officers",
+    "note": "A strike on a passenger bus in Zaporizhzhia killed 20 people, and a bomb in the capital killed three senior military officers. The same day the US president said Russia had agreed to ceasefires at New Year and Orthodox Christmas.",
+    "mechanisms": [
+      "commitment-problem"
+    ],
+    "countries": [
+      "Ukraine",
+      "Russia"
+    ],
+    "lon": 35.14,
+    "lat": 47.84,
+    "place": "Zaporizhzhia, Ukraine",
+    "arc": [
+      [
+        37.6,
+        55.8
+      ],
+      [
+        35.14,
+        47.84
+      ]
+    ],
+    "global": false,
+    "metric": "29 people",
+    "metricName": "killed on 11 December",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Casualty figures are from Ukrainian officials; the bombing was still being investigated."
+  },
+  {
+    "id": "c-20261211-ukraine-russia-signal-holiday-truces",
+    "date": "2026-12-11",
+    "era": "2026",
+    "group": "Political",
+    "sub": "Diplomacy and crisis management",
+    "dir": "De-escalatory",
+    "mag": 2,
+    "title": "Ukraine and Russia signal support for US-backed holiday ceasefires",
+    "note": "After separate calls with the US president, both leaders backed pauses over the holidays and a prisoner exchange described as the largest of the war, 1,702 from each side. Ukraine's president stopped short of saying the ceasefires were agreed.",
+    "mechanisms": [
+      "commitment-problem"
+    ],
+    "countries": [
+      "Ukraine",
+      "Russia",
+      "United States"
+    ],
+    "lon": 30.52,
+    "lat": 50.45,
+    "place": "Kyiv, Ukraine",
+    "arc": null,
+    "global": false,
+    "metric": "3,404 prisoners",
+    "metricName": "proposed for exchange",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+    },
+    "checked": "2026-12-30",
+    "limitations": "A statement of intent at this stage, with details left to negotiators."
+  },
+  {
+    "id": "c-20261211-japan-hypersonic-missiles-hokkaido",
+    "date": "2026-12-11",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Alliances and military capacity",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Japan deploys long-range glide missiles on Hokkaido despite Russian warnings",
+    "note": "The Type 25 system started operations at Camp Kamifurano, about 250 km from an island Russia holds and Japan claims. Moscow had lodged a protest and threatened countermeasures; Tokyo says the missiles are for deterrence.",
+    "mechanisms": [
+      "security-dilemma"
+    ],
+    "countries": [
+      "Japan",
+      "Russia"
+    ],
+    "lon": 142.47,
+    "lat": 43.46,
+    "place": "Kamifurano, Japan",
+    "arc": null,
+    "global": false,
+    "metric": "about 250 km",
+    "metricName": "from Kunashir Island",
+    "source": {
+      "label": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/12/2003869325"
+    },
+    "checked": "2026-12-30",
+    "limitations": "The current range and number of launchers are not given in detail."
+  },
+  {
+    "id": "c-20261211-saada-prison-strike",
+    "date": "2026-12-11",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Houthis say an air strike on a Saada prison kills at least 57",
+    "note": "The Houthi-run health ministry blamed Saudi Arabia for the strike on a detention facility in northern Yemen, and a Houthi official said some of the dead were due to be freed in a prisoner exchange. Saudi Arabia had not publicly confirmed responsibility.",
+    "mechanisms": [
+      "commitment-problem"
+    ],
+    "countries": [
+      "Yemen",
+      "Saudi Arabia"
+    ],
+    "lon": 43.76,
+    "lat": 16.94,
+    "place": "Saada, Yemen",
+    "arc": null,
+    "global": false,
+    "metric": "at least 57 people",
+    "metricName": "killed, per the Houthi health ministry",
+    "source": {
+      "label": "Outlook India",
+      "url": "https://www.outlookindia.com/international/yemen-saudi-airstrike-saada-prison-57-killed-houthi-detention-centre"
+    },
+    "checked": "2026-12-30",
+    "limitations": "The toll and attribution come from the Houthi authorities alone."
+  },
+  {
+    "id": "c-20261212-serbia-explosives-plant-blast",
+    "date": "2026-12-12",
+    "era": "2026",
+    "group": "Technology",
+    "sub": "Cyber and hybrid activity",
+    "dir": "Mixed",
+    "mag": 2,
+    "title": "Blasts destroy much of a Serbian explosives plant and injure over 1,700",
+    "note": "The death toll later reached 16, and European investigators were sent to help find the cause. A US media report said US intelligence believes Russia's military spy agency was responsible, which Moscow calls entirely groundless.",
+    "mechanisms": [
+      "misperception"
+    ],
+    "countries": [
+      "Serbia",
+      "Russia"
+    ],
+    "lon": 20.26,
+    "lat": 44.65,
+    "place": "Baric, Serbia",
+    "arc": null,
+    "global": false,
+    "metric": "more than 1,700 people",
+    "metricName": "injured",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o"
+    },
+    "checked": "2026-12-30",
+    "limitations": "The cause has not been established; the sabotage claim is an unpublished intelligence assessment."
+  },
+  {
+    "id": "c-20261214-uk-attributes-energy-cyberattack",
+    "date": "2026-12-14",
+    "era": "2026",
+    "group": "Technology",
+    "sub": "Cyber and hybrid activity",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "UK says Russia almost certainly hit its energy sector with a cyberattack",
+    "note": "The prime minister said a June attack, believed to be the work of Russia's domestic security service, was the first known offensive cyberattack of its kind by the Russian state against the UK. Officials said the impact was limited; Russia called the claim baseless.",
+    "mechanisms": [
+      "security-dilemma"
+    ],
+    "countries": [
+      "United Kingdom",
+      "Russia"
+    ],
+    "lon": -0.13,
+    "lat": 51.5,
+    "place": "London, United Kingdom",
+    "arc": [
+      [
+        37.6,
+        55.8
+      ],
+      [
+        -0.13,
+        51.5
+      ]
+    ],
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cx5y1l9e8znjo"
+    },
+    "checked": "2026-12-30",
+    "limitations": "The government has not published the target, the duration or the evidence."
+  },
+  {
+    "id": "c-20261214-colombia-cauca-massacre",
+    "date": "2026-12-14",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Non-state conflict and state capacity",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Gunmen kill at least 13 in a Colombian village amid a wave of attacks",
+    "note": "The attack at a meeting in Cauca came a day after two drone strikes killed six soldiers. Armed gangs have stepped up violence in what appears to be retaliation for a government offensive.",
+    "mechanisms": [
+      "state-weakness"
+    ],
+    "countries": [
+      "Colombia"
+    ],
+    "lon": -76.5,
+    "lat": 2.9,
+    "place": "Cauca, Colombia",
+    "arc": null,
+    "global": false,
+    "metric": "at least 13 people",
+    "metricName": "killed",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do"
+    },
+    "checked": "2026-12-30",
+    "limitations": "No armed group had claimed responsibility."
+  },
+  {
+    "id": "c-20261215-largest-prisoner-exchange",
+    "date": "2026-12-15",
+    "era": "2026",
+    "group": "Political",
+    "sub": "Diplomacy and crisis management",
+    "dir": "De-escalatory",
+    "mag": 2,
+    "title": "Russia and Ukraine begin the largest prisoner exchange of the war",
+    "note": "Five hundred people from each side were exchanged in Belarus on the first day, with a total of more than 3,000 expected. Some of the freed Ukrainians had been held since the start of the full-scale invasion in 2022.",
+    "mechanisms": [
+      "commitment-problem"
+    ],
+    "countries": [
+      "Ukraine",
+      "Russia",
+      "Belarus"
+    ],
+    "lon": 28,
+    "lat": 53.5,
+    "place": "Belarus",
+    "arc": null,
+    "global": false,
+    "metric": "more than 3,000 people",
+    "metricName": "expected total",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+    },
+    "checked": "2026-12-30",
+    "limitations": "The full total was an expectation on the first day."
+  },
+  {
+    "id": "c-20261215-us-troops-guantanamo-plan",
+    "date": "2026-12-15",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Pentagon plans to send hundreds of troops to Guantanamo Bay",
+    "note": "Two US officials said the move over the coming weeks was for training exercises. It came as Washington increased pressure on Cuba with an embargo and sanctions that have led to an energy crisis on the island.",
+    "mechanisms": [
+      "steps-to-war"
+    ],
+    "countries": [
+      "Cuba",
+      "United States"
+    ],
+    "lon": -75.15,
+    "lat": 19.9,
+    "place": "Guantanamo Bay, Cuba",
+    "arc": [
+      [
+        -77,
+        38.9
+      ],
+      [
+        -75.15,
+        19.9
+      ]
+    ],
+    "global": false,
+    "metric": "hundreds of troops",
+    "metricName": "planned",
+    "source": {
+      "label": "CBS News",
+      "url": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Based on unnamed officials; the stated purpose was training."
+  },
+  {
+    "id": "c-20261215-eight-states-warn-sudan-spread",
+    "date": "2026-12-15",
+    "era": "2026",
+    "group": "Political",
+    "sub": "Diplomacy and crisis management",
+    "dir": "Mixed",
+    "mag": 2,
+    "title": "Eight countries warn over fighting and build-ups on Sudan's eastern border",
+    "note": "Egypt, Saudi Arabia, Qatar, Turkey, Kuwait, Oman, Pakistan and Somalia issued a joint statement of concern. A Sudanese commander had said forces inside Ethiopia were preparing to attack Gedaref state.",
+    "mechanisms": [
+      "alliance-entanglement",
+      "misperception"
+    ],
+    "countries": [
+      "Sudan",
+      "Ethiopia",
+      "Egypt"
+    ],
+    "lon": 35.4,
+    "lat": 14.0,
+    "place": "Gedaref, Sudan",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war"
+    },
+    "checked": "2026-12-30",
+    "limitations": "The reported build-up is a claim by one side in the war."
+  },
+  {
+    "id": "c-20261216-north-korea-third-launch-week",
+    "date": "2026-12-16",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Nuclear weapons and arms control",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "North Korea fires missiles for the third time in a week",
+    "note": "South Korea's military said the weapons, including at least one ballistic missile, flew toward waters off the North's west coast. A day earlier Pyongyang had vowed to strengthen its nuclear forces over what it called US-led threats.",
+    "mechanisms": [
+      "security-dilemma"
+    ],
+    "countries": [
+      "North Korea",
+      "South Korea"
+    ],
+    "lon": 125.3,
+    "lat": 38.9,
+    "place": "North Korea",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Associated Press via News4JAX",
+      "url": "https://www.news4jax.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Launch details come from the South Korean military."
+  },
+  {
+    "id": "c-20261216-israel-artillery-kills-un-peacekeepers",
+    "date": "2026-12-16",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Israeli artillery kills four UN peacekeepers from Nepal in southern Syria",
+    "note": "The UN said its position in the Mount Hermon area was hit and others were wounded. Israel expressed deep regret and called the strike inadvertent; Nepal called it a grave violation of international law.",
+    "mechanisms": [
+      "misperception"
+    ],
+    "countries": [
+      "Israel",
+      "Syria",
+      "Nepal"
+    ],
+    "lon": 35.86,
+    "lat": 33.41,
+    "place": "Mount Hermon area, Syria",
+    "arc": null,
+    "global": false,
+    "metric": "4 peacekeepers",
+    "metricName": "killed",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Whether the fire was a mistake is the Israeli military's account."
+  },
+  {
+    "id": "c-20261216-israel-3000-settler-homes",
+    "date": "2026-12-16",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate tensions and proxy support",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Israel advances plans for more than 3,000 settler homes in the West Bank",
+    "note": "A defence ministry planning body moved the projects forward days after the new government took office. Palestinians and Israeli peace groups condemned the decision; the defence minister said the government is committed to strengthening the settlements.",
+    "mechanisms": [
+      "indivisible-issues",
+      "domestic-incentives"
+    ],
+    "countries": [
+      "Israel",
+      "Palestine"
+    ],
+    "lon": 35.2,
+    "lat": 32.2,
+    "place": "West Bank",
+    "arc": null,
+    "global": false,
+    "metric": "more than 3,000 homes",
+    "metricName": "advanced",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Planning approvals do not mean that construction has begun."
+  },
+  {
+    "id": "c-20261220-crimean-bridge-rail-halted",
+    "date": "2026-12-20",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 4,
+    "title": "Ukraine says it halted rail traffic to Crimea with strikes on the bridge",
+    "note": "The Russian-installed head of Crimea said more than 200 drones and missiles were used in the raid. Short-distance trains resumed on Monday, but longer services did not.",
+    "mechanisms": [
+      "commitment-problem"
+    ],
+    "countries": [
+      "Ukraine",
+      "Russia"
+    ],
+    "lon": 36.51,
+    "lat": 45.31,
+    "place": "Crimean Bridge",
+    "arc": [
+      [
+        30.52,
+        50.45
+      ],
+      [
+        36.51,
+        45.31
+      ]
+    ],
+    "global": false,
+    "metric": "more than 200 drones and missiles",
+    "metricName": "used, per Russian-installed officials",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+    },
+    "checked": "2026-12-30",
+    "limitations": "The extent of structural damage was not independently confirmed."
+  },
+  {
+    "id": "c-20261220-iran-weapons-scientist-car-bomb",
+    "date": "2026-12-20",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate tensions and proxy support",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Car bomb near Tehran kills the reported head of Iran's chemical weapons work",
+    "note": "No one claimed the attack, which also killed the scientist's driver. Ten days later a semi-official Iranian agency accused Israel of the assassination.",
+    "mechanisms": [
+      "steps-to-war"
+    ],
+    "countries": [
+      "Iran",
+      "Israel"
+    ],
+    "lon": 50.93,
+    "lat": 35.6,
+    "place": "Safadasht, Iran",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "The Jerusalem Post",
+      "url": "https://jpost.com/middle-east/iran-news/article-919816"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Responsibility is unproven, the victim's role rests on unnamed sources, and reports differ on their name."
+  },
+  {
+    "id": "c-20261221-us-drone-strike-southern-iraq",
+    "date": "2026-12-21",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 4,
+    "title": "Drone strike in southern Iraq kills three Iranians; US official says it was US",
+    "note": "Iraq's government said a drone hit a vehicle in the south, and Iran's consulate in Basra said three citizens were killed. A US official cited by Axios said Washington carried out the strike, and Iran's top security official promised painful revenge.",
+    "mechanisms": [
+      "steps-to-war"
+    ],
+    "countries": [
+      "Iraq",
+      "Iran",
+      "United States"
+    ],
+    "lon": 46.2,
+    "lat": 31.05,
+    "place": "Dhi Qar, Iraq",
+    "arc": null,
+    "global": false,
+    "metric": "3 Iranians",
+    "metricName": "killed",
+    "source": {
+      "label": "Cyprus Mail",
+      "url": "https://cyprus-mail.com/2026/12/22/iran-condemns-us-attack-in-iraq-that-killed-three-iranians"
+    },
+    "checked": "2026-12-30",
+    "limitations": "The US had not formally claimed the strike."
+  },
+  {
+    "id": "c-20261221-north-korea-plenum-nuclear-measures",
+    "date": "2026-12-21",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Nuclear weapons and arms control",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "North Korea says it adopted decisive new measures to expand its nuclear posture",
+    "note": "The leader told a year-end party meeting that the arsenal is not up for negotiation and its status is irreversible. No details of the measures were given.",
+    "mechanisms": [
+      "security-dilemma"
+    ],
+    "countries": [
+      "North Korea"
+    ],
+    "lon": 125.75,
+    "lat": 39.03,
+    "place": "Pyongyang, North Korea",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Known only through state media, with no specifics."
+  },
+  {
+    "id": "c-20261221-south-sudan-famine-projected",
+    "date": "2026-12-21",
+    "era": "2026",
+    "group": "Environmental",
+    "sub": "Food security and climate stress",
+    "dir": "Contextual",
+    "mag": 2,
+    "title": "Famine projected in three South Sudan counties by the end of March",
+    "note": "A UN-backed expert committee expects famine in Nyirol, Uror and Akobo West in Jonglei state. It says conflict is driving the crisis, with El Nino dry spells causing crop failure.",
+    "mechanisms": [
+      "state-weakness"
+    ],
+    "countries": [
+      "South Sudan"
+    ],
+    "lon": 32.2,
+    "lat": 7.7,
+    "place": "Jonglei, South Sudan",
+    "arc": null,
+    "global": false,
+    "metric": "3 counties",
+    "metricName": "projected to reach famine",
+    "source": {
+      "label": "World Food Programme",
+      "url": "https://www.wfp.org/news/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action"
+    },
+    "checked": "2026-12-30",
+    "limitations": "A projection based on limited data from hard-to-reach areas, not a declaration."
+  },
+  {
+    "id": "c-20261222-iran-missiles-patriot-kuwait",
+    "date": "2026-12-22",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 4,
+    "title": "Iran says it fired missiles at a US Patriot battery in Kuwait",
+    "note": "The Revolutionary Guards said the attack on Ali Al Salem Air Base answered a violation of Iranian airspace and a failed US attack near Jask. It came hours after the drone strike in Iraq; sirens sounded across Kuwait.",
+    "mechanisms": [
+      "steps-to-war"
+    ],
+    "countries": [
+      "Iran",
+      "Kuwait",
+      "United States"
+    ],
+    "lon": 47.52,
+    "lat": 29.35,
+    "place": "Ali Al Salem Air Base, Kuwait",
+    "arc": [
+      [
+        51.4,
+        35.7
+      ],
+      [
+        47.52,
+        29.35
+      ]
+    ],
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "HNGN",
+      "url": "https://www.hngn.com/articles/274209/20261222/iran-claims-missile-strike-us-patriot-site-kuwait.htm"
+    },
+    "checked": "2026-12-30",
+    "limitations": "US officials had not confirmed any operation near Jask, and damage at the base was not established."
+  },
+  {
+    "id": "c-20261223-finland-shoots-down-russian-missile",
+    "date": "2026-12-23",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 4,
+    "title": "Finland shoots down a Russian cruise missile that crossed its border",
+    "note": "Finnish jets downed a Kh-101, a type that can carry a 450 kg warhead, over forest. Russia's president later confirmed it was Russian and blamed a technical malfunction; Finland's president said there was no reason to believe it was deliberate.",
+    "mechanisms": [
+      "misperception",
+      "alliance-entanglement"
+    ],
+    "countries": [
+      "Finland",
+      "Russia"
+    ],
+    "lon": 27.5,
+    "lat": 61.5,
+    "place": "Finland",
+    "arc": [
+      [
+        33,
+        59.5
+      ],
+      [
+        27.5,
+        61.5
+      ]
+    ],
+    "global": false,
+    "metric": "450 kg",
+    "metricName": "warhead the missile type can carry",
+    "source": {
+      "label": "NPR",
+      "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+    },
+    "checked": "2026-12-30",
+    "limitations": "The malfunction is Russia's explanation; the investigation was still open. The marker shows the country, not the crash site."
+  },
+  {
+    "id": "c-20261223-pakistan-taliban-second-exchange",
+    "date": "2026-12-23",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 4,
+    "title": "Pakistan and the Taliban trade air strikes for the second time in a month",
+    "note": "Pakistan said it killed 19 militants in Paktika province. The Taliban said the strikes killed 12 people, most of them women and children, and the UN mission counted at least eight civilians dead. The Taliban claimed strikes in return.",
+    "mechanisms": [
+      "steps-to-war"
+    ],
+    "countries": [
+      "Afghanistan",
+      "Pakistan"
+    ],
+    "lon": 69.3,
+    "lat": 32.6,
+    "place": "Barmal, Afghanistan",
+    "arc": [
+      [
+        73.05,
+        33.7
+      ],
+      [
+        69.3,
+        32.6
+      ]
+    ],
+    "global": false,
+    "metric": "at least 8 civilians",
+    "metricName": "killed, per the UN mission",
+    "source": {
+      "label": "FDD's Long War Journal",
+      "url": "https://www.longwarjournal.org/archives/2026/12/pakistan-and-the-taliban-exchange-airstrikes-for-second-time-this-month.php"
+    },
+    "checked": "2026-12-30",
+    "limitations": "The parties dispute who was killed."
+  },
+  {
+    "id": "c-20261225-christmas-truce-thousands-violations",
+    "date": "2026-12-25",
+    "era": "2026",
+    "group": "Political",
+    "sub": "Diplomacy and crisis management",
+    "dir": "Mixed",
+    "mag": 2,
+    "title": "Christmas truce in Ukraine holds in part as both sides allege violations",
+    "note": "Russia said the pause was holding while accusing Ukraine of 3,210 violations in a day; Ukraine reported 101 clashes and more than 4,000 attack drones over the same period. Two more pauses were planned for New Year and Orthodox Christmas.",
+    "mechanisms": [
+      "commitment-problem"
+    ],
+    "countries": [
+      "Ukraine",
+      "Russia"
+    ],
+    "lon": 37.5,
+    "lat": 48.3,
+    "place": "Eastern Ukraine",
+    "arc": null,
+    "global": false,
+    "metric": "101 clashes",
+    "metricName": "in 24 hours, per Ukraine",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Both counts are from the warring parties."
+  },
+  {
+    "id": "c-20261225-gallabat-border-town-fighting",
+    "date": "2026-12-25",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Non-state conflict and state capacity",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Fighting reaches Sudan's border crossing with Ethiopia and thousands flee",
+    "note": "Sudan's army said it repelled a Rapid Support Forces attack on Gallabat, while the paramilitary group claimed the town. The UN migration agency estimated that 4,975 people fled in one day, and the crossing closed.",
+    "mechanisms": [
+      "state-weakness",
+      "alliance-entanglement"
+    ],
+    "countries": [
+      "Sudan",
+      "Ethiopia"
+    ],
+    "lon": 36.15,
+    "lat": 12.97,
+    "place": "Gallabat, Sudan",
+    "arc": null,
+    "global": false,
+    "metric": "4,975 people",
+    "metricName": "displaced from Gallabat in a day",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Control of the town was disputed."
+  },
+  {
+    "id": "c-20261226-russian-drone-crosses-into-poland",
+    "date": "2026-12-26",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate tensions and proxy support",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Russian drone crosses into Poland days after the missile over Finland",
+    "note": "Poland's military said early findings suggest that Ukrainian electronic jamming diverted the drone, which it believes came down near Hrubieszow. Finland also reported a suspected airspace violation by a Russian military plane.",
+    "mechanisms": [
+      "misperception",
+      "alliance-entanglement"
+    ],
+    "countries": [
+      "Poland",
+      "Russia",
+      "Finland"
+    ],
+    "lon": 23.9,
+    "lat": 50.8,
+    "place": "Hrubieszow, Poland",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Russia's president later denied that a Russian drone had entered Poland."
+  },
+  {
+    "id": "c-20261226-israel-kills-hezbollah-chief-of-staff",
+    "date": "2026-12-26",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Israel kills Hezbollah's chief of staff in a strike south of Beirut",
+    "note": "Hezbollah confirmed the death. It was the closest attack to the Lebanese capital in months and the first on a senior Hezbollah figure under Israel's new government.",
+    "mechanisms": [
+      "steps-to-war"
+    ],
+    "countries": [
+      "Israel",
+      "Lebanon"
+    ],
+    "lon": 35.47,
+    "lat": 33.76,
+    "place": "Dohet al-Hoss, Lebanon",
+    "arc": [
+      [
+        34.8,
+        32.1
+      ],
+      [
+        35.47,
+        33.76
+      ]
+    ],
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+    },
+    "checked": "2026-12-30",
+    "limitations": "The claim that he led efforts to rebuild its forces is the Israeli military's."
+  },
+  {
+    "id": "c-20261227-sudan-declares-ethiopia-aggressor",
+    "date": "2026-12-27",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate tensions and proxy support",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Sudan declares Ethiopia an aggressor state",
+    "note": "Sudan's Security and Defence Council acted after the foreign minister called Ethiopia's actions a declaration of war. Khartoum says attacks on Gedaref state were launched from Ethiopian soil and that Ethiopia gives the Rapid Support Forces military support.",
+    "mechanisms": [
+      "alliance-entanglement",
+      "steps-to-war"
+    ],
+    "countries": [
+      "Sudan",
+      "Ethiopia"
+    ],
+    "lon": 32.53,
+    "lat": 15.6,
+    "place": "Khartoum, Sudan",
+    "arc": [
+      [
+        32.53,
+        15.6
+      ],
+      [
+        38.75,
+        9.03
+      ]
+    ],
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Ethiopia rejects the accusation, and neither side's claims have been independently verified."
+  },
+  {
+    "id": "c-20261227-nigeria-zamfara-village-attack",
+    "date": "2026-12-27",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Non-state conflict and state capacity",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Gunmen kill at least 21 in a village in northwest Nigeria",
+    "note": "The attack in Zamfara state lasted about five hours and came just before an election rally at which the vice president promised to restore security. A local chief said about 50 women were seized and then abandoned when troops gave chase.",
+    "mechanisms": [
+      "state-weakness"
+    ],
+    "countries": [
+      "Nigeria"
+    ],
+    "lon": 5.9,
+    "lat": 11.8,
+    "place": "Zamfara, Nigeria",
+    "arc": null,
+    "global": false,
+    "metric": "at least 21 people",
+    "metricName": "killed",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Tolls come from residents and a village chief."
+  },
+  {
+    "id": "c-20261228-us-strikes-cuba-havana-shipyard",
+    "date": "2026-12-28",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 4,
+    "title": "US launches air strikes on a naval shipyard in Havana",
+    "note": "Washington said the predawn attack targeted a missile and drone program that the US president called, without offering evidence, a direct threat. It was the most significant known US military action against Cuba since the Bay of Pigs in 1961.",
+    "mechanisms": [
+      "steps-to-war",
+      "misperception"
+    ],
+    "countries": [
+      "United States",
+      "Cuba"
+    ],
+    "lon": -82.34,
+    "lat": 23.14,
+    "place": "Havana, Cuba",
+    "arc": [
+      [
+        -77,
+        38.9
+      ],
+      [
+        -82.34,
+        23.14
+      ]
+    ],
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Associated Press via OPB",
+      "url": "https://www.opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Cuba denies having offensive weapons, and the US claims have not been independently verified."
+  },
+  {
+    "id": "c-20261228-cuba-severs-us-ties",
+    "date": "2026-12-28",
+    "era": "2026",
+    "group": "Political",
+    "sub": "Diplomacy and crisis management",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Cuba cuts remaining ties with the US and orders its diplomats out",
+    "note": "Havana also suspended flights returning Cuban migrants. Its president said Cuba wants to avoid military escalation but would respond forcefully to any attack; the US president has threatened a much more powerful strike if Cuba acts.",
+    "mechanisms": [
+      "commitment-problem",
+      "steps-to-war"
+    ],
+    "countries": [
+      "Cuba",
+      "United States"
+    ],
+    "lon": -82.38,
+    "lat": 23.11,
+    "place": "Havana, Cuba",
+    "arc": [
+      [
+        -82.38,
+        23.11
+      ],
+      [
+        -77,
+        38.9
+      ]
+    ],
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Scripps News via WPTV",
+      "url": "https://www.wptv.com/us-news/cuba-to-expel-us-diplomats-halt-repatriation-flights-following-military-strike"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Reports differ on the deadline for the diplomats to leave."
+  },
+  {
+    "id": "c-20261228-mocha-port-strike",
+    "date": "2026-12-28",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Houthis say a Saudi strike on Yemen's port of Mocha killed dozens",
+    "note": "A Houthi-run agency first reported at least 15 dead and said rescuers were also hit; the Houthi health ministry later put the toll at 37. Mocha lies near the Bab el-Mandeb Strait, a Red Sea shipping chokepoint.",
+    "mechanisms": [
+      "steps-to-war"
+    ],
+    "countries": [
+      "Yemen",
+      "Saudi Arabia"
+    ],
+    "lon": 43.25,
+    "lat": 13.32,
+    "place": "Mocha, Yemen",
+    "arc": null,
+    "global": false,
+    "metric": "15 to 37 people",
+    "metricName": "killed, per Houthi authorities",
+    "source": {
+      "label": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/29/saudi-strike-yemen-mocha/"
+    },
+    "checked": "2026-12-30",
+    "limitations": "The tolls come from Houthi authorities and could not be verified; the later figure was reported by The Jerusalem Post."
+  },
+  {
+    "id": "c-20261229-security-council-cuba-meeting",
+    "date": "2026-12-29",
+    "era": "2026",
+    "group": "Political",
+    "sub": "Diplomacy and crisis management",
+    "dir": "Mixed",
+    "mag": 2,
+    "title": "UN Security Council members largely condemn the US strikes on Cuba",
+    "note": "The outgoing UN secretary-general told an emergency meeting that the strikes violated international law and the UN charter. The US ambassador defended them, and the United Kingdom said it was concerned.",
+    "mechanisms": [
+      "alliance-entanglement"
+    ],
+    "countries": [
+      "United States",
+      "Cuba"
+    ],
+    "lon": -73.97,
+    "lat": 40.75,
+    "place": "United Nations, New York",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "NPR",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+    },
+    "checked": "2026-12-30",
+    "limitations": "A permanent member can veto any resolution, so the meeting could not bind the US."
+  },
+  {
+    "id": "c-20261229-hormuz-three-tankers-mines",
+    "date": "2026-12-29",
+    "era": "2026",
+    "group": "Economic",
+    "sub": "Energy and maritime chokepoints",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Iran says three more tankers hit mines in Hormuz; US claims total control",
+    "note": "UK maritime authorities issued four alerts about attacks on tankers since Sunday, and US Central Command said it destroyed an Iranian sea drone suspected of laying mines. At least 13 vessels were reported attacked from 14 to 20 December, the highest weekly count of the war.",
+    "mechanisms": [
+      "commitment-problem",
+      "steps-to-war"
+    ],
+    "countries": [
+      "Iran",
+      "United States"
+    ],
+    "lon": 56.5,
+    "lat": 26.4,
+    "place": "Strait of Hormuz",
+    "arc": null,
+    "global": false,
+    "metric": "13 vessels",
+    "metricName": "reported attacked in one week, 14 to 20 December",
+    "source": {
+      "label": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+    },
+    "checked": "2026-12-30",
+    "limitations": "The mine claims come from Iranian state media."
+  },
+  {
+    "id": "c-20261230-houthis-claim-four-saudi-targets",
+    "date": "2026-12-30",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Houthis claim strikes on four Saudi sites and warn seven ports to evacuate",
+    "note": "The group said it hit a Riyadh power station, Jeddah port, Jazan's economic port and Abha airport, and promised to answer escalation with escalation. The warning covers Saudi Arabia's Red Sea ports.",
+    "mechanisms": [
+      "steps-to-war"
+    ],
+    "countries": [
+      "Yemen",
+      "Saudi Arabia"
+    ],
+    "lon": 39.17,
+    "lat": 21.48,
+    "place": "Jeddah, Saudi Arabia",
+    "arc": [
+      [
+        44.2,
+        15.35
+      ],
+      [
+        39.17,
+        21.48
+      ]
+    ],
+    "global": false,
+    "metric": "7 ports",
+    "metricName": "told to evacuate",
+    "source": {
+      "label": "The Jerusalem Post",
+      "url": "https://jpost.com/middle-east/article-919848"
+    },
+    "checked": "2026-12-30",
+    "limitations": "There was no immediate Saudi confirmation of the four strikes."
+  },
+  {
+    "id": "c-20261230-russia-ukraine-strikes-before-new-year-truce",
+    "date": "2026-12-30",
+    "era": "2026",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 4,
+    "title": "Russia and Ukraine trade deadly strikes hours before a New Year ceasefire",
+    "note": "A Russian attack on energy sites killed at least eight civilians, and local officials said a Ukrainian attack on Lgov in Russia's Kursk region killed at least 15. A two-day ceasefire then took effect, confirmed by both militaries.",
+    "mechanisms": [
+      "commitment-problem"
+    ],
+    "countries": [
+      "Ukraine",
+      "Russia"
+    ],
+    "lon": 33.39,
+    "lat": 47.91,
+    "place": "Kryvyi Rih, Ukraine",
+    "arc": [
+      [
+        37.6,
+        55.8
+      ],
+      [
+        33.39,
+        47.91
+      ]
+    ],
+    "global": false,
+    "metric": "at least 23 people",
+    "metricName": "killed on both sides",
+    "source": {
+      "label": "CNN",
+      "url": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+    },
+    "checked": "2026-12-30",
+    "limitations": "Tolls are from each side's officials; Kyiv had not commented on the Lgov attack."
+  },
+  {
+    "id": "c-20261230-kremlin-january-peace-talks",
+    "date": "2026-12-30",
+    "era": "2026",
+    "group": "Political",
+    "sub": "Diplomacy and crisis management",
+    "dir": "De-escalatory",
+    "mag": 2,
+    "title": "Kremlin says new US-brokered talks on Ukraine could start in January",
+    "note": "An aide said US envoys are working toward a round in Abu Dhabi after a call between the two presidents. Russia still wants a comprehensive settlement rather than a short ceasefire, and Ukraine rejects withdrawing from the Donbas.",
+    "mechanisms": [
+      "commitment-problem",
+      "indivisible-issues"
+    ],
+    "countries": [
+      "Russia",
+      "Ukraine",
+      "United States"
+    ],
+    "lon": 37.62,
+    "lat": 55.75,
+    "place": "Moscow, Russia",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+    },
+    "checked": "2026-12-30",
+    "limitations": "A Kremlin account; no date had been confirmed."
+  },
+  {
+    "id": "c-20261230-iraq-kataib-hezbollah-weapons-talks",
+    "date": "2026-12-30",
+    "era": "2026",
+    "group": "Political",
+    "sub": "Domestic institutions and legitimacy",
+    "dir": "De-escalatory",
+    "mag": 2,
+    "title": "Iraq reports progress on bringing militia weapons under state control",
+    "note": "The government said brigades linked to two Iran-aligned groups have been integrated into a state-sanctioned force after talks with Kataib Hezbollah. The group called the meeting positive but did not say it would disarm.",
+    "mechanisms": [
+      "state-weakness"
+    ],
+    "countries": [
+      "Iraq"
+    ],
+    "lon": 44.37,
+    "lat": 33.31,
+    "place": "Baghdad, Iraq",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group"
+    },
+    "checked": "2026-12-30",
+    "limitations": "The integration claim is the government's, and no weapons handover was verified."
+  }
+]

@@ -1,0 +1,307 @@
+[
+  {
+    "id": "d-20261231-us-weighs-iran-strikes",
+    "date": "2026-12-31",
+    "era": "daily",
+    "group": "War / conflict",
+    "sub": "Interstate tensions and proxy support",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Iran warns it is ready as US reportedly weighs resuming major strikes",
+    "note": "The source reports that the US president discussed resuming major combat operations against Iran, Iran warned it is ready, and oil prices jumped. A return to large-scale strikes would reopen the war and add risk to Gulf energy supply.",
+    "mechanisms": [
+      "security-dilemma",
+      "private-information",
+      "commitment-problem"
+    ],
+    "countries": [
+      "Iran",
+      "United States"
+    ],
+    "lon": 51.39,
+    "lat": 35.69,
+    "place": "Iran",
+    "arc": [
+      [
+        -77.04,
+        38.9
+      ],
+      [
+        51.39,
+        35.69
+      ]
+    ],
+    "global": false,
+    "metric": "more than 6 percent",
+    "metricName": "rise in oil prices on the reports",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+    },
+    "checked": "2026-12-31",
+    "auto": true,
+    "limitations": "The US deliberations rest on press reports, and no decision to strike is confirmed. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261231-kharkiv-truce-strike",
+    "date": "2026-12-31",
+    "era": "daily",
+    "group": "War / conflict",
+    "sub": "Interstate combat and intervention",
+    "dir": "Escalatory",
+    "mag": 4,
+    "title": "Russian drones hit Kharkiv during New Year ceasefire, killing a child",
+    "note": "Ukrainian officials report that Russian drones struck Kharkiv after the 48-hour truce took effect, killing a child. A breach of even a short ceasefire weakens confidence that a longer one would hold.",
+    "mechanisms": [
+      "commitment-problem"
+    ],
+    "countries": [
+      "Russia",
+      "Ukraine"
+    ],
+    "lon": 36.23,
+    "lat": 49.99,
+    "place": "Kharkiv",
+    "arc": [
+      [
+        37.62,
+        55.75
+      ],
+      [
+        36.23,
+        49.99
+      ]
+    ],
+    "global": false,
+    "metric": "1 child killed, 2 other people injured",
+    "metricName": "reported casualties",
+    "source": {
+      "label": "Kyiv Independent",
+      "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/"
+    },
+    "checked": "2026-12-31",
+    "auto": true,
+    "limitations": "Attribution and casualty figures come from Ukrainian officials and are not independently verified. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261231-gedaref-hotel-strike",
+    "date": "2026-12-31",
+    "era": "daily",
+    "group": "War / conflict",
+    "sub": "Non-state conflict and state capacity",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "Drone strike on a hotel in Sudan's Gedaref kills a television cameraman",
+    "note": "A television network says its cameraman died in a strike on a hotel amid reports of multiple explosions across Gedaref city. Drone attacks on a city in the east point to the reach of Sudan's civil war and the risk to civilians and reporters.",
+    "mechanisms": [
+      "state-weakness"
+    ],
+    "countries": [
+      "Sudan"
+    ],
+    "lon": 35.39,
+    "lat": 14.04,
+    "place": "Gedaref",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+    },
+    "checked": "2026-12-31",
+    "auto": true,
+    "limitations": "The item does not establish who launched the drone or the full casualty toll. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261229-iraq-nujaba-integration",
+    "date": "2026-12-29",
+    "era": "daily",
+    "group": "War / conflict",
+    "sub": "Non-state conflict and state capacity",
+    "dir": "Mixed",
+    "mag": 2,
+    "title": "Iraq orders Iran-backed Nujaba units into state-run militia forces",
+    "note": "Iraq's prime minister ordered military formations of an Iran-backed militia folded into the Popular Mobilization Forces. The move tests state control over armed groups while tensions with Iran rise.",
+    "mechanisms": [
+      "state-weakness",
+      "commitment-problem",
+      "alliance-entanglement"
+    ],
+    "countries": [
+      "Iraq",
+      "Iran"
+    ],
+    "lon": 44.37,
+    "lat": 33.31,
+    "place": "Baghdad",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "FDD's Long War Journal",
+      "url": "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-integrate-iran-backed-nujaba-units-as-tensions-with-tehran-rise.php"
+    },
+    "checked": "2026-12-31",
+    "auto": true,
+    "limitations": "An integration order does not show that the units have given up independent command or weapons. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261231-us-copper-tariff",
+    "date": "2026-12-31",
+    "era": "daily",
+    "group": "Economic",
+    "sub": "Critical minerals and strategic resources",
+    "dir": "Escalatory",
+    "mag": 3,
+    "title": "US puts a 15 percent tariff on refined copper imports",
+    "note": "The US president imposed an import tariff on refined copper, a metal central to power grids and weapons production. It extends trade restrictions further into strategic materials.",
+    "mechanisms": [
+      "domestic-incentives"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "lon": -77.04,
+    "lat": 38.9,
+    "place": "Washington",
+    "arc": null,
+    "global": false,
+    "metric": "15 percent",
+    "metricName": "tariff on refined copper imports",
+    "source": {
+      "label": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/"
+    },
+    "checked": "2026-12-31",
+    "auto": true,
+    "limitations": "The summary does not give the effective date, exemptions or affected suppliers. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261231-cuba-missile-intel",
+    "date": "2026-12-31",
+    "era": "daily",
+    "group": "Political",
+    "sub": "Domestic institutions and legitimacy",
+    "dir": "Contextual",
+    "mag": 1,
+    "title": "US intelligence has not found the Cuban missile program cited for strikes",
+    "note": "Sources say US intelligence has not found that Cuba is developing the missiles the US president cited to justify the attack. A gap between the stated rationale and the intelligence bears on the legitimacy of the operation and of any further strikes.",
+    "mechanisms": [
+      "misperception",
+      "private-information",
+      "domestic-incentives"
+    ],
+    "countries": [
+      "United States",
+      "Cuba"
+    ],
+    "lon": -77.04,
+    "lat": 38.9,
+    "place": "Washington",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/31/world/us-intelligence-no-cuba-missiles/"
+    },
+    "checked": "2026-12-31",
+    "auto": true,
+    "limitations": "The account relies on unnamed sources and the underlying assessments are not public. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261231-turkey-s400-f35",
+    "date": "2026-12-31",
+    "era": "daily",
+    "group": "War / conflict",
+    "sub": "Alliances and military capacity",
+    "dir": "De-escalatory",
+    "mag": 2,
+    "title": "Turkey expects F-35 return after Russian S-400 systems leave the country",
+    "note": "Turkey says it expects the US to lift sanctions and restrictions now that the Russian air defense systems have left. Resolving the dispute would close a long rift within NATO and reduce a defense tie with Russia.",
+    "mechanisms": [
+      "alliance-entanglement"
+    ],
+    "countries": [
+      "Turkey",
+      "United States",
+      "Russia"
+    ],
+    "lon": 32.85,
+    "lat": 39.93,
+    "place": "Ankara",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss"
+    },
+    "checked": "2026-12-31",
+    "auto": true,
+    "limitations": "This is Turkey's expectation, and the item reports no US decision to readmit it or lift restrictions. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261231-unhcr-sea-deaths",
+    "date": "2026-12-31",
+    "era": "daily",
+    "group": "Social",
+    "sub": "Population and migration",
+    "dir": "Contextual",
+    "mag": 1,
+    "title": "UN counts at least 4,400 refugees and migrants dead or missing at sea",
+    "note": "The UN refugee agency reports that deaths and disappearances on six major sea routes rose this year despite fewer crossings. The figures indicate the dangers facing people on the move, including those fleeing conflict.",
+    "mechanisms": [],
+    "countries": [
+      "Multiple countries"
+    ],
+    "lon": 0,
+    "lat": 20,
+    "place": "World",
+    "arc": null,
+    "global": true,
+    "metric": "at least 4,400 people",
+    "metricName": "refugees and migrants reported dead or missing on six sea routes this year",
+    "source": {
+      "label": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169092"
+    },
+    "checked": "2026-12-31",
+    "auto": true,
+    "limitations": "Reported deaths are likely incomplete, and the figure does not separate people fleeing war from other migrants. Drafted by an automated daily job from the linked report; not yet reviewed."
+  },
+  {
+    "id": "d-20261230-iraq-marshes-water",
+    "date": "2026-12-30",
+    "era": "daily",
+    "group": "Environmental",
+    "sub": "Water and land",
+    "dir": "De-escalatory",
+    "mag": 2,
+    "title": "Water returns to Iraq's central marshes after five years of drought",
+    "note": "Families and their water buffalo have begun returning to the marshes as water comes back. Recovery eases pressure on livelihoods and displacement in an area exposed to water stress.",
+    "mechanisms": [],
+    "countries": [
+      "Iraq"
+    ],
+    "lon": 47,
+    "lat": 31.2,
+    "place": "Central Marshes",
+    "arc": null,
+    "global": false,
+    "metric": "",
+    "metricName": "",
+    "source": {
+      "label": "NPR",
+      "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought"
+    },
+    "checked": "2026-12-31",
+    "auto": true,
+    "limitations": "A field report cannot show how lasting or widespread the recovery is. Drafted by an automated daily job from the linked report; not yet reviewed."
+  }
+]

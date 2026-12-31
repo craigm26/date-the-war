@@ -1,8 +1,23 @@
 [
  {
+  "date": "2026-12-31",
+  "count": 7,
+  "auto": 7,
+  "url": "https://craigmerry.com/date-the-war/#day@2026-12-31@reel",
+  "titles": [
+   "Russian drones hit Kharkiv during New Year ceasefire, killing a child",
+   "Drone strike on a hotel in Sudan's Gedaref kills a television cameraman",
+   "US puts a 15 percent tariff on refined copper imports",
+   "Iran warns it is ready as US reportedly weighs resuming major strikes",
+   "Turkey expects F-35 return after Russian S-400 systems leave the country",
+   "US intelligence has not found the Cuban missile program cited for strikes",
+   "UN counts at least 4,400 refugees and migrants dead or missing at sea"
+  ]
+ },
+ {
   "date": "2026-12-30",
-  "count": 8,
-  "auto": 4,
+  "count": 9,
+  "auto": 5,
   "url": "https://craigmerry.com/date-the-war/#day@2026-12-30@reel",
   "titles": [
    "Russia and Ukraine trade deadly strikes hours before a New Year ceasefire",
@@ -10,6 +25,7 @@
    "Pentagon report says China is advancing its options for invading Taiwan",
    "Iraq reports progress on bringing militia weapons under state control",
    "Kremlin says new US-brokered talks on Ukraine could start in January",
+   "Water returns to Iraq's central marshes after five years of drought",
    "A 48-hour New Year ceasefire between Russia and Ukraine takes effect",
    "North Korea's leader condemns Cuba strike but voices goodwill to US president",
    "Report finds US needs years to replace weapons spent on Iran"
@@ -17,14 +33,15 @@
  },
  {
   "date": "2026-12-29",
-  "count": 5,
-  "auto": 3,
+  "count": 6,
+  "auto": 4,
   "url": "https://craigmerry.com/date-the-war/#day@2026-12-29@reel",
   "titles": [
    "Funding gap forces UN food agency to cut aid to 900,000 people in Sudan",
    "Displacement in Yemen passes 450,000 people since August",
    "Iran says three more tankers hit mines in Hormuz; US claims total control",
    "UN Security Council members largely condemn the US strikes on Cuba",
+   "Iraq orders Iran-backed Nujaba units into state-run militia forces",
    "US president hails Cuba talks as other states warn against more strikes"
   ]
  },
@@ -1218,20 +1235,6 @@
    "Floods and landslides kill dozens in India and Nepal",
    "Iran reroutes oil trade north as Hormuz war blocks south",
    "Swiss voters reject stricter limits on neutrality law"
-  ]
- },
- {
-  "date": "2026-09-26",
-  "count": 6,
-  "auto": 6,
-  "url": "https://craigmerry.com/date-the-war/#day@2026-09-26@reel",
-  "titles": [
-   "US rejects Iran's seven-day Hormuz ceasefire plan",
-   "Yemen's government orders general mobilization against Houthis",
-   "Houthi intelligence network built with Russia, Iran under attack",
-   "Cuba warns UN of intensifying US economic pressure",
-   "Iran war disrupts oil exports, squeezes Iraq's economy",
-   "Bangkok declared flood disaster zone as rain overwhelms city"
   ]
  }
 ]
